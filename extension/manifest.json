@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "BrCl",
+  "version": "1.0.0",
+  "description": "A CLI browser-control bridge",
+  "minimum_chrome_version": "135",
+  "action": {},
+  "permissions": [
+    "tabs",
+    "alarms",
+    "userScripts"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
